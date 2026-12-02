@@ -1,6 +1,6 @@
 """Last Words at 1 Percent — a phone's last words at 1% battery.
 
-Writes one line (under 200 characters) to /output/entry.txt.
+Writes one line (129 characters, under 200) to /output/entry.txt.
 """
 
 import os
